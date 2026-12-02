@@ -1,0 +1,52 @@
+Oyunumuz yolcuları ve yükleri alıp, farklı kasabalara götürüp hem ulaşımı hemde pazarlığı sağladığımız bir felaket sonrası dünya.
+Oyuncunun her yolculuğu yeni bir risk, kazanç ve gelişim fırsatı sunar.
+İstasyonda yolcuları ve yükleri alarak trenin kapasitesini yönetmek.
+Belirlenen güzergâhta ilerlemek, haydut saldırıları ve tuz fırtınalarıyla karşılaşmak.
+Ulaşılan şehirde ürünleri satarak gelir elde etmek.
+Kazanılan gelirle yeni vagonlar ve tren parçaları satın almak.
+Yeni demir yolu bağlantıları kurarak keşfedilmemiş şehirlere ulaşmak.
+Her yolculukta kazanılan kaynaklar bir sonraki yolculuğun olanaklarını genişletir. Oyuncu yalnızca kendi trenini değil, dünyanın ulaşım ve ticaret ağını da geliştirir.
+İlk oynanabilir sürümün amacı, oyuncuya tren yönetimi, yolculuk ve ticaret deneyimini küçük bir oyun alanında sunmaktır.
+Key Action 
+W - Hızlanma
+S - Yavaşlama
+Space - Fren yapma
+Left Click - Seçim ve etkileşim
+Mouse Scroll - Kamera yakınlaştırma
+M - Güzergâh haritası
+R - Time Compass
+Ctrl + Z - Ray döşeme işlemini geri alma
+Ctrl + Y - Ray döşeme işlemini yineleme
+ESC - Oyunu duraklatma
+Living Caravan: Oyuncunun ihtiyaçlarına göre yeni vagonlar ekleyebildiği ve trenin yapısını değiştirebildiği bir sistem.
+Railway Navigation: Lokomotifin raylar üzerinde hareket etmesi ve yol ayrımlarında farklı güzergâhlara yönelmesi.
+Passenger & Cargo Management: Sınırlı vagon kapasitesinin yolcular ve ticari ürünler arasında dengelenmesi.
+Risk and Reward: Daha tehlikeli ancak daha kazançlı güzergâhlar ile güvenli yollar arasında seçim yapılması.
+Railway Construction: Hasarlı veya eksik demir yolu bağlantılarının yeniden oluşturulması.
+İlk prototipte tren hareketi ve temel taşıma sistemi öncelikli olacak, diğer mekanikler aşamalı olarak eklenecektir.
+Oyuncu, birbirinden kopmuş şehirler arasında yeniden ulaşım sağlayarak ve ticaret ağını genişleterek ilerleme kaydeder.
+Win Conditions;
+- Yolcuları ve gerekli yükleri hedef istasyona ulaştırmak.
+- Ticaret görevlerini başarıyla tamamlamak.
+- Hasarlı demir yollarını onararak yeni şehirlerin bağlantısını açmak.
+Lose Conditions;
+- Lokomotifin yolculuğa devam edemeyecek kadar hasar alması.
+- Görev için gerekli yüklerin kaybedilmesi.
+- Yolculuğu tamamlamak için gereken kaynakların tükenmesi.
+Visual Style
+Iron Caravan'ın görsel kimliği, terk edilmiş bir dünyanın içinde yeniden doğan medeniyet fikrine dayanır.
+Oyun, stilize Low Poly modeller ve izometrik kamera açısıyla tasarlanacaktır. Kurak bozkırlar, eski demir yolları, terk edilmiş istasyonlar ve kayalık kanyonlar dünyanın yalnızlığını yansıtırken hareket eden lokomotif umudu ve yeniden yapılanmayı temsil edecektir.
+Renk paletinde soluk sarı, toprak kahverengisi, pas kırmızısı ve koyu metal tonları kullanılacaktır. Lokomotifin siyah gövdesi ve sıcak renkli mekanik detayları, çevresinden ayrılmasını sağlayacaktır.
+Buhar, toz, kıvılcım ve rüzgâr efektleri oyun dünyasına hareket kazandıracaktır.
+Out of Box – Out of Scope;
+Oyunun temel kimliğini korumak ve geliştirme sürecini yönetilebilir tutmak için aşağıdaki özellikler kapsam dışında bırakılacaktır:
+- Multiplayer ve çevrim içi oyun sistemleri.
+- Karakterin trenden inerek açık dünyada serbestçe dolaşması.
+- Gelişmiş silah ve yakın dövüş mekanikleri.
+- Gerçekçi mühendislik düzeyinde tren simülasyonu.
+- Sonsuz ve rastgele oluşturulan oyun dünyaları.
+- Detaylı karakter özelleştirme sistemleri.
+- Uzun sinematik sahneler ve kapsamlı karakter seslendirmeleri.
+- Mobil ve konsol sürümleri.
+Projenin önceliği, büyük ve karmaşık bir dünya oluşturmak yerine tren, ticaret, keşif ve strateji mekaniklerinin birbiriyle uyumlu çalıştığı bir oyun deneyimi sunmaktır.
+
