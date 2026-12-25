@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="28" result="Passed" total="28" passed="28" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0,0763941">
+  <test-suite type="TestSuite" id="1043" name="My project (15)" fullname="My project (15)" runstate="Runnable" testcasecount="28" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.076394" total="28" passed="28" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1035" name="IronCaravan.EditMode.Tests.dll" fullname="C:/Users/Asus/Unity/My project (15)/Library/ScriptAssemblies/IronCaravan.EditMode.Tests.dll" runstate="Runnable" testcasecount="28" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.053816" total="28" passed="28" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="5432" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="ArrayStackTests" fullname="ArrayStackTests" classname="ArrayStackTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.027120" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1004" name="GrowKapasiteDoluncaCalisiyorMu" fullname="ArrayStackTests.GrowKapasiteDoluncaCalisiyorMu" methodname="GrowKapasiteDoluncaCalisiyorMu" classname="ArrayStackTests" runstate="Runnable" seed="331062054" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.015861" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1003" name="PeekElemanSilmedenGösteriyorMu" fullname="ArrayStackTests.PeekElemanSilmedenGösteriyorMu" methodname="PeekElemanSilmedenGösteriyorMu" classname="ArrayStackTests" runstate="Runnable" seed="152990895" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000421" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1002" name="PushVePopDogruCalısiyorMu" fullname="ArrayStackTests.PushVePopDogruCalısiyorMu" methodname="PushVePopDogruCalısiyorMu" classname="ArrayStackTests" runstate="Runnable" seed="903424702" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000153" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1005" name="DoublyLinkedListTests" fullname="DoublyLinkedListTests" classname="DoublyLinkedListTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.007818" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1006" name="AddLast_AddsNode" fullname="DoublyLinkedListTests.AddLast_AddsNode" methodname="AddLast_AddsNode" classname="DoublyLinkedListTests" runstate="Runnable" seed="740168077" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000374" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1010" name="Concat_JoinsLists" fullname="DoublyLinkedListTests.Concat_JoinsLists" methodname="Concat_JoinsLists" classname="DoublyLinkedListTests" runstate="Runnable" seed="312152547" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000370" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1007" name="InsertAfter_InsertsNode" fullname="DoublyLinkedListTests.InsertAfter_InsertsNode" methodname="InsertAfter_InsertsNode" classname="DoublyLinkedListTests" runstate="Runnable" seed="305004431" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000254" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1008" name="Remove_RemovesNode" fullname="DoublyLinkedListTests.Remove_RemovesNode" methodname="Remove_RemovesNode" classname="DoublyLinkedListTests" runstate="Runnable" seed="1622033034" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000173" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1011" name="Reverse_ReversesList" fullname="DoublyLinkedListTests.Reverse_ReversesList" methodname="Reverse_ReversesList" classname="DoublyLinkedListTests" runstate="Runnable" seed="695946442" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000186" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1009" name="SplitAfter_SplitsList" fullname="DoublyLinkedListTests.SplitAfter_SplitsList" methodname="SplitAfter_SplitsList" classname="DoublyLinkedListTests" runstate="Runnable" seed="1435315559" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000239" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1012" name="ObjectPoolTests" fullname="ObjectPoolTests" classname="ObjectPoolTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.006175" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1014" name="Get_DecreasesCount" fullname="ObjectPoolTests.Get_DecreasesCount" methodname="Get_DecreasesCount" classname="ObjectPoolTests" runstate="Runnable" seed="1680544243" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.001982" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1017" name="Get_EmptyPool_CreatesObject" fullname="ObjectPoolTests.Get_EmptyPool_CreatesObject" methodname="Get_EmptyPool_CreatesObject" classname="ObjectPoolTests" runstate="Runnable" seed="1132916788" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000272" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1013" name="Pool_InitialCapacity" fullname="ObjectPoolTests.Pool_InitialCapacity" methodname="Pool_InitialCapacity" classname="ObjectPoolTests" runstate="Runnable" seed="1543492171" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000158" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1016" name="Pool_ReusesObject" fullname="ObjectPoolTests.Pool_ReusesObject" methodname="Pool_ReusesObject" classname="ObjectPoolTests" runstate="Runnable" seed="1497452850" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000169" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1015" name="Release_IncreasesCount" fullname="ObjectPoolTests.Release_IncreasesCount" methodname="Release_IncreasesCount" classname="ObjectPoolTests" runstate="Runnable" seed="10070347" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000163" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1018" name="PlatformQueueTests" fullname="PlatformQueueTests" classname="PlatformQueueTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.003281" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1023" name="BoardNext_AllCancelled_ReturnsNull" fullname="PlatformQueueTests.BoardNext_AllCancelled_ReturnsNull" methodname="BoardNext_AllCancelled_ReturnsNull" classname="PlatformQueueTests" runstate="Runnable" seed="689702466" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000173" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1022" name="BoardNext_EmptyQueue_ReturnsNull" fullname="PlatformQueueTests.BoardNext_EmptyQueue_ReturnsNull" methodname="BoardNext_EmptyQueue_ReturnsNull" classname="PlatformQueueTests" runstate="Runnable" seed="411556617" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000086" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1020" name="BoardNext_FollowsFIFO" fullname="PlatformQueueTests.BoardNext_FollowsFIFO" methodname="BoardNext_FollowsFIFO" classname="PlatformQueueTests" runstate="Runnable" seed="1993264840" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000152" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1021" name="BoardNext_SkipsCancelledPassenger" fullname="PlatformQueueTests.BoardNext_SkipsCancelledPassenger" methodname="BoardNext_SkipsCancelledPassenger" classname="PlatformQueueTests" runstate="Runnable" seed="1108736624" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000145" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1019" name="Enqueue_AddsPassenger" fullname="PlatformQueueTests.Enqueue_AddsPassenger" methodname="Enqueue_AddsPassenger" classname="PlatformQueueTests" runstate="Runnable" seed="22584590" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000104" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1024" name="RingQueueTests" fullname="RingQueueTests" classname="RingQueueTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.003354" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1026" name="BosKuyrukFalseDonuyorMu" fullname="RingQueueTests.BosKuyrukFalseDonuyorMu" methodname="BosKuyrukFalseDonuyorMu" classname="RingQueueTests" runstate="Runnable" seed="450448288" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000352" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1025" name="FIFO_DogruCalisiyorMu" fullname="RingQueueTests.FIFO_DogruCalisiyorMu" methodname="FIFO_DogruCalisiyorMu" classname="RingQueueTests" runstate="Runnable" seed="738626305" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000229" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1027" name="PeekElemaniSilmedenGosteriyorMu" fullname="RingQueueTests.PeekElemaniSilmedenGosteriyorMu" methodname="PeekElemaniSilmedenGosteriyorMu" classname="RingQueueTests" runstate="Runnable" seed="1283621304" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000205" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1028" name="WrapVeGrowDogruCalisiyorMu" fullname="RingQueueTests.WrapVeGrowDogruCalisiyorMu" methodname="WrapVeGrowDogruCalisiyorMu" classname="RingQueueTests" runstate="Runnable" seed="1682422236" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000245" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1029" name="TelegraphTests" fullname="TelegraphTests" classname="TelegraphTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.003081" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1033" name="HasMessages_ReturnsCorrectValue" fullname="TelegraphTests.HasMessages_ReturnsCorrectValue" methodname="HasMessages_ReturnsCorrectValue" classname="TelegraphTests" runstate="Runnable" seed="1969786295" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000231" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1032" name="ReadMessage_EmptyQueue_ReturnsNull" fullname="TelegraphTests.ReadMessage_EmptyQueue_ReturnsNull" methodname="ReadMessage_EmptyQueue_ReturnsNull" classname="TelegraphTests" runstate="Runnable" seed="310168289" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000077" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1031" name="ReadMessage_FollowsFIFO" fullname="TelegraphTests.ReadMessage_FollowsFIFO" methodname="ReadMessage_FollowsFIFO" classname="TelegraphTests" runstate="Runnable" seed="1083409592" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000129" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1034" name="SendMessage_IgnoresEmptyMessages" fullname="TelegraphTests.SendMessage_IgnoresEmptyMessages" methodname="SendMessage_IgnoresEmptyMessages" classname="TelegraphTests" runstate="Runnable" seed="1128132028" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000100" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1030" name="SendMessage_IncreasesCount" fullname="TelegraphTests.SendMessage_IncreasesCount" methodname="SendMessage_IncreasesCount" classname="TelegraphTests" runstate="Runnable" seed="141296153" result="Passed" start-time="2026-12-25 16:20:03Z" end-time="2026-12-25 16:20:03Z" duration="0.000096" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Saving results to: C:/Users/Asus/AppData/LocalLow/DefaultCompany/My project (15)\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
